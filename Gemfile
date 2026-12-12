@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 source 'https://rubygems.org'
-ruby '4.0.5'
+ruby '4.0.10'
 
 gem 'acts-as-taggable-on'
 gem 'addressable'
@@ -56,8 +56,8 @@ group :development, :test do
 end
 
 group :test do
-  gem 'capybara'
+  gem 'capybara', git: 'https://github.com/teamcapybara/capybara', branch: 'master'
   gem 'capybara-screenshot'
   gem 'selenium'
-  gem 'webdrivers', require: false
+  gem 'selenium-webdriver'
 end
