@@ -52,6 +52,9 @@ feature 'Admin' do
       expect(page).to have_content '2020-10-02'
 
       visit admin_tracks_path
+
+      expect(page).to have_current_path admin_tracks_path
+
       click_on_last 'publish'
       expect(page).to have_content 'track with recorded time has been published!'
     end

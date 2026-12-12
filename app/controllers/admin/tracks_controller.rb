@@ -12,7 +12,7 @@ module Admin
     end
 
     def show
-      @track = Track.friendly.find(params[:id])
+      @track = Track.friendly.find(params.expect(:id))
 
       respond_to do |format|
         format.html # show.html.erb
@@ -30,14 +30,14 @@ module Admin
     end
 
     def clone
-      @track = Track.friendly.find(params[:id]).dup
+      @track = Track.friendly.find(params.expect(:id)).dup
       @track.published = false
       @track.filename = ''
       render 'new'
     end
 
     def edit
-      @track = Track.friendly.find(params[:id])
+      @track = Track.friendly.find(params.expect(:id))
     end
 
     def create
@@ -54,7 +54,7 @@ module Admin
     end
 
     def update
-      @track = Track.friendly.find(params[:id])
+      @track = Track.friendly.find(params.expect(:id))
       respond_to do |format|
         if @track.update(track_params)
           format.html { redirect_to admin_track_path(@track), notice: 'Track was successfully updated.' }
@@ -67,13 +67,13 @@ module Admin
     end
 
     def publish
-      track = Track.friendly.find(params[:id])
+      track = Track.friendly.find(params.expect(:id))
       track.update!(published: true) unless track.published
       redirect_to admin_tracks_path, notice: "#{track.title} has been published!"
     end
 
     def destroy
-      @track = Track.friendly.find(params[:id])
+      @track = Track.friendly.find(params.expect(:id))
       @track.destroy
 
       respond_to do |format|
