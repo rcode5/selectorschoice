@@ -56,8 +56,8 @@ group :development, :test do
 end
 
 group :test do
-  gem 'capybara'
+  gem 'capybara', git: 'https://github.com/teamcapybara/capybara', branch: 'master'
   gem 'capybara-screenshot'
   gem 'selenium'
-  gem 'webdrivers', require: false
+  gem 'selenium-webdriver'
 end
