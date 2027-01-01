@@ -280,7 +280,7 @@ GEM
     net-ssh (8.3.0)
       logger
       openssl (>= 3.2.0)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -309,6 +309,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
+    prism (2.3.0)
     prism (2.3.0-aarch64-linux-gnu)
     prism (2.3.0-aarch64-linux-musl)
     prism (2.3.0-arm-linux-gnu)
@@ -325,7 +326,7 @@ GEM
       byebug (~> 13.0)
       pry (>= 0.13, < 0.17)
     public_suffix (7.1.0)
-    puma (8.2.0)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
